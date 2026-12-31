@@ -1,0 +1,7 @@
+code=9
+name=0.8.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.8.0.apk
+sha256=377987c5ce92995490a2cad3ff66919a20f734699b64dc7a9c2b739fbff7e939
+notes:
+- التحديث من جوه التطبيق: لما تنزل نسخة جديدة على GitHub بيظهر زرار برتقاني في أول شاشة، بينزّلها ويتأكد إنها سليمة ويفتح التثبيت
+- زرار "شوف لو فيه تحديث" في آخر أول شاشة
