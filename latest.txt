@@ -1,6 +1,8 @@
-code=11
-name=0.9.1
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.9.1.apk
-sha256=affe8a65c5cd3c2a079acad7f6bb7235da8168f289643c8b96fa95dca550b09b
+code=12
+name=0.10.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.10.0.apk
+sha256=acdb4aaf68866195be8791b3eab55cb0456e4b0089e8f3bae843252e90bad376
 notes:
-- زرار "بحث بالباركود" بقى اسمه "استلام الـ FIT بالباركود"
+- زرار "من المعرض" في شاشة التصوير: تختار صورة الوش أو الضهر من الموبايل بدل ما تصوّر، وفي إعادة التصوير كمان
+- ممكن تختار وش من المعرض وتصوّر الضهر أو العكس
+- لو الكاميرا مش مسموح بيها، الشاشة بتفضل شغالة بالمعرض
