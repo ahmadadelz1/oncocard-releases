@@ -1,7 +1,8 @@
-code=14
-name=0.11.1
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.1.apk
-sha256=fb264b3f0ff8ebff356abfc5801ea24a18d06426c5df5f1dd6bb86554e2ed2f5
+code=15
+name=0.11.2
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.2.apk
+sha256=a6ffafd0ae565224ea8de5269c73ed61a7c0aec362f14b647a222a0a51c06f9a
 notes:
-- تصليح: اختيار صورة من المعرض كان بيفشل مع أي صورة ("الصورة دي مافتحتش")
-- تنزيل التحديث لو اتقطع بيكمّل من مكان ما وقف، حتى لو قفلت التطبيق، ويعيد المحاولة لوحده
+- تصليح: الحساب المحفوظ ماكانش بيتملى في صفحة دخول الموقع
+- زرار "املا الاسم والباسورد ودخول" في صفحة الدخول
+- "تأكيد" في المراجعة بقى معناه إن الرقم والاسم مطابقين، من غير علامات
