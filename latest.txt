@@ -1,6 +1,7 @@
-code=18
-name=0.11.5
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.5.apk
-sha256=18e9df5168b11227e99451f3855e1a9c9bb469b888c44f0acafa949772e080ef
+code=19
+name=0.11.6
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.6.apk
+sha256=e679b81e2ae9e2faa1772c904c1bdd64d4f1ec9c98b2aa884920af652c40f849
 notes:
-- زرار "تخطي الضهر" بعد تصوير الوش، وتختار الحالة الاجتماعية بنفسك في المراجعة
+- اختيار الصورة من المعرض بقى أسرع، و"استخدم الصورة" بيشتغل من غير ما تستنى التأكد من الرقم
+- عدسة مكبرة وإنت بتسحب أركان القص، والنقطة بتتحرك مع صباعك من غير ما تنط تحته
