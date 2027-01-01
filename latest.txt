@@ -1,8 +1,7 @@
-code=15
-name=0.11.2
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.2.apk
-sha256=a6ffafd0ae565224ea8de5269c73ed61a7c0aec362f14b647a222a0a51c06f9a
+code=16
+name=0.11.3
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.3.apk
+sha256=19ee83fe761e36d261848c5c0b5a621465f01367dcf7d06600947ab434eabf47
 notes:
-- تصليح: الحساب المحفوظ ماكانش بيتملى في صفحة دخول الموقع
-- زرار "املا الاسم والباسورد ودخول" في صفحة الدخول
-- "تأكيد" في المراجعة بقى معناه إن الرقم والاسم مطابقين، من غير علامات
+- الحالات المحفوظة متقسمة بالأيام، وكل يوم بيتفتح ويتقفل (النهارده بيبقى مفتوح)
+- زرار حساب الموقع والبحث عن تحديث بقوا فوق، وبينهم وبين الاختيارات الرئيسية فاصل
