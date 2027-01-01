@@ -1,9 +1,6 @@
-code=17
-name=0.11.4
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.4.apk
-sha256=706262c11b971112f336f82b5e83db508a616d455b895298c88ac420d9f195c0
+code=18
+name=0.11.5
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.11.5.apk
+sha256=18e9df5168b11227e99451f3855e1a9c9bb469b888c44f0acafa949772e080ef
 notes:
-- السكرينشوت بقى مسموح
-- التلات اختيارات الرئيسية جنب بعض، كل واحد بلون وأيقونة
-- حساب الموقع والتحديث تحتهم
-- عنوان كل يوم فيه يوم الأسبوع والتاريخ، ومعاه "النهارده" أو "امبارح"
+- زرار "تخطي الضهر" بعد تصوير الوش، وتختار الحالة الاجتماعية بنفسك في المراجعة
