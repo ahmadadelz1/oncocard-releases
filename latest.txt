@@ -1,7 +1,6 @@
-code=35
-name=0.20.1
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.20.1.apk
-sha256=5fea44518be4a205c34dbb52b535aed61a127757e7f5efb78991541d79544c06
+code=36
+name=0.21.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.21.0.apk
+sha256=e704964da2ac9fd2a26312654c611eea2be4f9ea2cd007a6f90aa3939533182c
 notes:
-- الحالة الاجتماعية بتتقري من سطرها بس ومن غير الباركود، ومابتخمنش "أرمل" من كلمة شبهها
-- أربع زراير للحالة الاجتماعية بدل القايمة
+- اتلغى تصوير ضهر البطاقة وقرايته. الحالة الاجتماعية بتختارها بدوسة وانت بتراجع البيانات
