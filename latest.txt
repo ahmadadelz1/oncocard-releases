@@ -1,7 +1,6 @@
-code=27
-name=0.17.0
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.17.0.apk
-sha256=c18307e45285a6460e398ef3fc1896e1396c91e5995266c670487001ffcddc0f
+code=28
+name=0.17.1
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.17.1.apk
+sha256=c3e7485dd0f4199105fd187784d12c10390fa3b8fdfebdbcff15b87a5b6b7856
 notes:
-- القراءة بتقول نتيجة الحالة في الآخر
-- لو اتسلمت أنبوبة فيت بتقول "كود الفيت" وتقرا الكود حرف حرف
+- كود الفيت بيتقري بالإنجليزي: Capital للحرف الكبير و Small للصغير، والأرقام بالإنجليزي
