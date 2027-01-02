@@ -1,7 +1,8 @@
-code=22
-name=0.14.0
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.14.0.apk
-sha256=7f2476d87fbdec6f1e914d25f6daf533806697c1237e09f93ac9120c48a0a9c4
+code=23
+name=0.15.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.15.0.apk
+sha256=71c479f6ecad88f1a9ae3908236c63c8e3d82d2f9850676fc23e84f62694237a
 notes:
-- زرار "الإعدادات": سرعة النطق، والوقفة بعد كل اسم أو رقم، واختيار الصوت، وتجربة القراءة
-- خط فاصل بين الحالات
+- القراءة بصوت مصري متسجل جوه التطبيق، ست أو راجل، ومن غير نت
+- زرار المايك بيبقى أحمر وبيتحرك مع صوتك وهو بيسمع
+- الرقم القومي والموبايل بيتكتبوا في الخانة أول بأول وانت بتقولهم
