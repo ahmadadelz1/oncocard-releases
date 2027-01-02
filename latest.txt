@@ -1,7 +1,7 @@
-code=26
-name=0.16.0
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.16.0.apk
-sha256=81531b69ce45800df433e0cd4fa3e03aa016bff8bbf0d946ce761bc6a9853f6e
+code=27
+name=0.17.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.17.0.apk
+sha256=c18307e45285a6460e398ef3fc1896e1396c91e5995266c670487001ffcddc0f
 notes:
-- تصليح التحديث: التنزيل كان بيقف ويقول النت قطع لما تطلع نسخة أحدث وملف القديمة يتشال
-- زرار "سكان كود الفيت اللي اتسلم" تحت كل حالة متأكدة، والكود باين في خانة الحالة
+- القراءة بتقول نتيجة الحالة في الآخر
+- لو اتسلمت أنبوبة فيت بتقول "كود الفيت" وتقرا الكود حرف حرف
