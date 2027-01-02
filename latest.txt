@@ -1,6 +1,7 @@
-code=36
-name=0.21.0
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.21.0.apk
-sha256=e704964da2ac9fd2a26312654c611eea2be4f9ea2cd007a6f90aa3939533182c
+code=37
+name=0.22.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.22.0.apk
+sha256=5c658865db97f9ba3d85407cecc408ea544c18a8b72e4c87c08a343ed990f677
 notes:
-- اتلغى تصوير ضهر البطاقة وقرايته. الحالة الاجتماعية بتختارها بدوسة وانت بتراجع البيانات
+- التطبيق بينزّل آخر نسخة لوحده وبيظهر زرار "ثبّت آخر نسخة"، وتقدر تقفل ده من الإعدادات
+- بيشوف النسخة الجديدة من غير تأخير
