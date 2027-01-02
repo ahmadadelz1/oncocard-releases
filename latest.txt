@@ -1,6 +1,6 @@
-code=30
-name=0.17.3
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.17.3.apk
-sha256=6564fdec71869069f0ca989b3f26cc4ef42aa760d9e6c561418be82a40153a38
+code=31
+name=0.18.0
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.18.0.apk
+sha256=bbdfb997f23ba588920c4cb599c736640f3bb72fbb0a5db11ed4e1e86b1cf380
 notes:
-- نطق "متبحثش" اتظبط: مَتْبَحَثْش
+- بعد كل صورة بالكاميرا (الوش والضهر) تظبط الأركان والفلتر أو توافق، وبعدها اللي بعدها
