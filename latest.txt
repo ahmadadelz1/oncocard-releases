@@ -1,7 +1,7 @@
-code=24
-name=0.15.1
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.15.1.apk
-sha256=b8daea103ffbb59099bdf048f7f88c49f8f7271dd4c58c08f657fff83f67535e
+code=25
+name=0.15.2
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.15.2.apk
+sha256=897b9785441b47459d91477f36c2c989673871314f64fc615926d7d1bf887a71
 notes:
-- إعدادات قراءة الاسم منفصلة عن إعدادات قراءة الرقم: السرعة والوقفة وتجربة لكل واحد
-- الوقفة بتنزل لحد الصفر، والسرعة بتوصل 200%
+- القراءة بتقول "الرقم القومي" قبل الرقم، وبتقرا التليفون وقبله "رقم التليفون"
+- التليفون باين في خانة الحالة بره
