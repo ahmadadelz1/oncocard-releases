@@ -1,8 +1,7 @@
-code=23
-name=0.15.0
-apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.15.0.apk
-sha256=71c479f6ecad88f1a9ae3908236c63c8e3d82d2f9850676fc23e84f62694237a
+code=24
+name=0.15.1
+apk=https://github.com/ahmadadelz1/oncocard-releases/raw/main/OncoCard-v0.15.1.apk
+sha256=b8daea103ffbb59099bdf048f7f88c49f8f7271dd4c58c08f657fff83f67535e
 notes:
-- القراءة بصوت مصري متسجل جوه التطبيق، ست أو راجل، ومن غير نت
-- زرار المايك بيبقى أحمر وبيتحرك مع صوتك وهو بيسمع
-- الرقم القومي والموبايل بيتكتبوا في الخانة أول بأول وانت بتقولهم
+- إعدادات قراءة الاسم منفصلة عن إعدادات قراءة الرقم: السرعة والوقفة وتجربة لكل واحد
+- الوقفة بتنزل لحد الصفر، والسرعة بتوصل 200%
